@@ -7,6 +7,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-10
+
 ### Added
 
 - Add opt-in support for `jiff` as an alternative to `chrono`. Enable with
