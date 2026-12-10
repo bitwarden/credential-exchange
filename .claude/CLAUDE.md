@@ -22,15 +22,10 @@ also its rustdoc front page. Broken links in it fail the `cargo doc` CI step.
 
 ## Memory zeroization caveat
 
-The README disclaimer states:
-
-> This library does not automatically clear sensitive values from memory. It is heavily encouraged
-> to use it alongside a zeroizing global allocator like
-> [`zeroizing-alloc`](https://crates.io/crates/zeroizing-alloc). We may be open to pull requests
-> that adds native `zeroize` support depending on the developer ergonomics.
-
-The same disclaimer appears in the root, `credential-exchange-format` and
-`credential-exchange-protocol` READMEs; keep them in sync.
+The library does not clear sensitive values from memory; the README
+[Disclaimer](../README.md#disclaimer) recommends a zeroizing global allocator. The same
+disclaimer appears in the root, `credential-exchange-format` and `credential-exchange-protocol`
+READMEs; keep them in sync.
 
 ## Date backend features
 
