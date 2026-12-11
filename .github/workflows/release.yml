@@ -23,10 +23,14 @@ jobs:
     permissions:
       contents: read
       deployments: write
+      id-token: write
     steps:
       - name: Trigger release via bitwarden/deploy
         uses: bitwarden/gh-actions/trigger-actions@main
         with:
+          azure_subscription_id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+          azure_tenant_id: ${{ secrets.AZURE_TENANT_ID }}
+          azure_client_id: ${{ secrets.AZURE_CLIENT_ID }}
           task: release-credential-exchange
           data: |
             {
